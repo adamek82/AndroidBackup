@@ -1,0 +1,9 @@
+{
+  "adb": "adb",
+  "destination": "D:\\Backups\\AndroidPhone",
+  "source": "/sdcard",
+  "serial": null,
+  "workers": 4,
+  "include": ["DCIM", "Pictures", "Download"],
+  "exclude_directory_names": [".thumbnails"]
+}

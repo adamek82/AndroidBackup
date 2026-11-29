@@ -1,0 +1,24 @@
+# Local configuration: paths, device serials and private folder names
+/config*.json
+!/config.example.json
+*.local.json
+
+# Runtime output may contain private filenames and device identifiers
+*.log
+verify-*.jsonl
+verify-*.summary.json
+.androidbackup.lock
+.androidbackup-stage-*/
+.backup-versions/
+/reports/
+/backups/
+
+# Python and local development
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.vscode/
+.idea/
